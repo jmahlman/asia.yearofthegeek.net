@@ -253,17 +253,6 @@
   "h": 1600
  },
  {
-  "id": "b25ad19c-aeb0-4496-9f28-54c4ea350aaf",
-  "day": "2026-10-02",
-  "taken": "2026-10-02T11:28+09:00",
-  "caption": "Went to Gyeongbokgung Palace today and wore traditional hanbok. Very fun, lots of walking.",
-  "by": "John",
-  "src": "/assets/photos/b25ad19c-aeb0-4496-9f28-54c4ea350aaf.jpg",
-  "thumb": "/assets/photos/b25ad19c-aeb0-4496-9f28-54c4ea350aaf-thumb.jpg",
-  "w": 1200,
-  "h": 1600
- },
- {
   "id": "87b5febc-6c4f-450b-9cb7-4a794f3026a4",
   "day": "2026-10-02",
   "taken": "2026-10-02T11:28+09:00",
@@ -271,6 +260,17 @@
   "by": "John",
   "src": "/assets/photos/87b5febc-6c4f-450b-9cb7-4a794f3026a4.jpg",
   "thumb": "/assets/photos/87b5febc-6c4f-450b-9cb7-4a794f3026a4-thumb.jpg",
+  "w": 1200,
+  "h": 1600
+ },
+ {
+  "id": "b25ad19c-aeb0-4496-9f28-54c4ea350aaf",
+  "day": "2026-10-02",
+  "taken": "2026-10-02T11:28+09:00",
+  "caption": "Went to Gyeongbokgung Palace today and wore traditional hanbok. Very fun, lots of walking.",
+  "by": "John",
+  "src": "/assets/photos/b25ad19c-aeb0-4496-9f28-54c4ea350aaf.jpg",
+  "thumb": "/assets/photos/b25ad19c-aeb0-4496-9f28-54c4ea350aaf-thumb.jpg",
   "w": 1200,
   "h": 1600
  },
@@ -1562,17 +1562,6 @@
   "h": 1600
  },
  {
-  "id": "d068df22-2b9b-455c-8f36-767155f5ab99",
-  "day": "2026-10-12",
-  "taken": "2026-10-12T12:27+09:00",
-  "caption": "Another amazing yet tiring day. We are docked in Osaka but we took transit to Kyoto to see the Senbon Torii (Thousand Torii Gates) at Fushimi Inari Taisha Shrine. We ended up making the trek to the top of Mt Inari (about 660ft altitude change) and back down. We then walked around Kyoto a bit more and going down some shopping streets and historical areas. \n\nWe made our way back to Osaka for the Dotonbori market (a huge market of food, bars, and other shopping). We got more okonomiyaki (this is slightly different from the last one) and some ice cream before heading back to the ship. \n\nTomorrow, we are still here..we’ll see what adventure awaits.",
-  "by": "John",
-  "src": "/assets/photos/d068df22-2b9b-455c-8f36-767155f5ab99.jpg",
-  "thumb": "/assets/photos/d068df22-2b9b-455c-8f36-767155f5ab99-thumb.jpg",
-  "w": 1200,
-  "h": 1600
- },
- {
   "id": "e28d5764-ad50-44dd-bbaa-6a7162ac02c7",
   "day": "2026-10-12",
   "taken": "2026-10-12T12:27+09:00",
@@ -1582,6 +1571,17 @@
   "thumb": "/assets/photos/e28d5764-ad50-44dd-bbaa-6a7162ac02c7-thumb.jpg",
   "w": 1600,
   "h": 1200
+ },
+ {
+  "id": "d068df22-2b9b-455c-8f36-767155f5ab99",
+  "day": "2026-10-12",
+  "taken": "2026-10-12T12:27+09:00",
+  "caption": "Another amazing yet tiring day. We are docked in Osaka but we took transit to Kyoto to see the Senbon Torii (Thousand Torii Gates) at Fushimi Inari Taisha Shrine. We ended up making the trek to the top of Mt Inari (about 660ft altitude change) and back down. We then walked around Kyoto a bit more and going down some shopping streets and historical areas. \n\nWe made our way back to Osaka for the Dotonbori market (a huge market of food, bars, and other shopping). We got more okonomiyaki (this is slightly different from the last one) and some ice cream before heading back to the ship. \n\nTomorrow, we are still here..we’ll see what adventure awaits.",
+  "by": "John",
+  "src": "/assets/photos/d068df22-2b9b-455c-8f36-767155f5ab99.jpg",
+  "thumb": "/assets/photos/d068df22-2b9b-455c-8f36-767155f5ab99-thumb.jpg",
+  "w": 1200,
+  "h": 1600
  },
  {
   "id": "1b913011-3e36-4e94-8148-26c1bf7b5574",
@@ -1606,17 +1606,6 @@
   "h": 1200
  },
  {
-  "id": "9383fbe1-d047-48ca-9d23-d070955dcdf9",
-  "day": "2026-10-12",
-  "taken": "2026-10-12T13:15+09:00",
-  "caption": "Another amazing yet tiring day. We are docked in Osaka but we took transit to Kyoto to see the Senbon Torii (Thousand Torii Gates) at Fushimi Inari Taisha Shrine. We ended up making the trek to the top of Mt Inari (about 660ft altitude change) and back down. We then walked around Kyoto a bit more and going down some shopping streets and historical areas. \n\nWe made our way back to Osaka for the Dotonbori market (a huge market of food, bars, and other shopping). We got more okonomiyaki (this is slightly different from the last one) and some ice cream before heading back to the ship. \n\nTomorrow, we are still here..we’ll see what adventure awaits.",
-  "by": "John",
-  "src": "/assets/photos/9383fbe1-d047-48ca-9d23-d070955dcdf9.jpg",
-  "thumb": "/assets/photos/9383fbe1-d047-48ca-9d23-d070955dcdf9-thumb.jpg",
-  "w": 1600,
-  "h": 1200
- },
- {
   "id": "71ff4b0a-ca6c-43e1-929b-0d644653bf6d",
   "day": "2026-10-12",
   "taken": "2026-10-12T13:15+09:00",
@@ -1624,6 +1613,17 @@
   "by": "John",
   "src": "/assets/photos/71ff4b0a-ca6c-43e1-929b-0d644653bf6d.jpg",
   "thumb": "/assets/photos/71ff4b0a-ca6c-43e1-929b-0d644653bf6d-thumb.jpg",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "id": "9383fbe1-d047-48ca-9d23-d070955dcdf9",
+  "day": "2026-10-12",
+  "taken": "2026-10-12T13:15+09:00",
+  "caption": "Another amazing yet tiring day. We are docked in Osaka but we took transit to Kyoto to see the Senbon Torii (Thousand Torii Gates) at Fushimi Inari Taisha Shrine. We ended up making the trek to the top of Mt Inari (about 660ft altitude change) and back down. We then walked around Kyoto a bit more and going down some shopping streets and historical areas. \n\nWe made our way back to Osaka for the Dotonbori market (a huge market of food, bars, and other shopping). We got more okonomiyaki (this is slightly different from the last one) and some ice cream before heading back to the ship. \n\nTomorrow, we are still here..we’ll see what adventure awaits.",
+  "by": "John",
+  "src": "/assets/photos/9383fbe1-d047-48ca-9d23-d070955dcdf9.jpg",
+  "thumb": "/assets/photos/9383fbe1-d047-48ca-9d23-d070955dcdf9-thumb.jpg",
   "w": 1600,
   "h": 1200
  },

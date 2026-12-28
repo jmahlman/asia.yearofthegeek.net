@@ -530,7 +530,7 @@
     var date = d.getAttribute('data-dates').split(' ')[0];
     var tz = d.getAttribute('data-tz');
     if (d.getAttribute('data-mode') === 'air') {
-      note.textContent = '🕐 Travel day: each time below is local to that airport, and we cross the date line.';
+      note.textContent = '🕐 Travel day: each time below was local to that airport, and we crossed the date line.';
     } else {
       var noon = instant(date, 12, 0, tz);
       var diff = offset(tz, noon) - offset(yourTz, noon);

@@ -80,13 +80,13 @@
   <div class="hero-panel">
     <p class="boat" aria-hidden="true">🛫 🇰🇷 🚢 🇯🇵 🛬</p>
     <h1>{{ site.title }}</h1>
-    <p class="status" id="status">Sep 29 to Oct 20, 2026. Scroll down to follow along.</p>
+    <p class="status" id="status">Sep 29 to Oct 20, 2026. Scroll down to see the trip.</p>
     <a class="jump" id="jump" href="#" hidden><img class="us-icon" src="{{ '/assets/img/us.png' | relative_url }}" alt=""> Where are they today?</a>
     <p class="legend">
       <span class="key land">🌿 on land</span>
       <span class="key sea">🌊 at sea</span>
       <span class="key air">✈️ in the air</span>
-      <span class="tiny">All times are local. Tap an address to open it in Maps.</span>
+      <span class="tiny">All times were local. Tap an address to open it in Maps.</span>
     </p>
   </div>
 </header>
@@ -163,12 +163,12 @@
           <p>⚓ Port: <a href="https://www.google.com/maps/search/?api=1&amp;query={{ w.port | url_encode }}" target="_blank" rel="noopener">{{ w.port }}</a></p>
           {% endif %}
           {% if w.stay %}
-          <p>🛏️ Staying at <strong>{{ w.stay.name }}</strong><br>
+          <p>🛏️ Stayed at <strong>{{ w.stay.name }}</strong><br>
             <a href="https://www.google.com/maps/search/?api=1&amp;query={{ w.stay.name | append: ', ' | append: w.stay.address | url_encode }}" target="_blank" rel="noopener">{{ w.stay.address }}</a><br>
             <a href="tel:{{ w.stay.phone | remove: ' ' | remove: '-' }}">📞 {{ w.stay.phone }}</a>
           </p>
           {% elsif w.sleeping %}
-          <p>😴 Sleeping: <strong>{{ w.sleeping }}</strong></p>
+          <p>😴 Slept: <strong>{{ w.sleeping }}</strong></p>
           {% endif %}
         </div>
         {% endif %}

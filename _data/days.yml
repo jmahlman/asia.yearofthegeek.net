@@ -12,20 +12,20 @@
   tz: America/New_York
   route: [[39.8744, -75.2424], [47.4502, -122.3088], [37.4602, 126.4407]]  # PHL, SEA, ICN
   title: Philly to Seattle to Seoul
-  blurb: "Roughly one billion hours of airplane, some of it nearly empty. We lose a whole day to the date line and nobody gives it back until Oct 20."
+  blurb: "Roughly one billion hours of airplane, some of it nearly empty. We lost a whole day to the date line and nobody gave it back until Oct 20."
   schedule:
     - time: "7:05 AM"
-      what: Delta 2092 leaves Philadelphia
+      what: Delta 2092 left Philadelphia
       link: https://www.flightaware.com/live/flight/DAL2092
     - time: "10:04 AM"
-      what: Land in Seattle, stretch legs
+      what: Landed in Seattle, stretched our legs
       tz: America/Los_Angeles
     - time: "1:00 PM"
-      what: Delta 197 leaves Seattle
+      what: Delta 197 left Seattle
       link: https://www.flightaware.com/live/flight/DAL197
       tz: America/Los_Angeles
     - time: "4:50 PM"
-      what: Land at Incheon (on Wednesday!)
+      what: Landed at Incheon (on Wednesday!)
       tz: Asia/Seoul
       date: 2026-09-30
   sleeping: On a plane, badly
@@ -36,12 +36,12 @@
   tz: Asia/Seoul
   coords: [37.5345, 126.9937]
   title: Seoul, South Korea (Yongsan)
-  blurb: Land, find the hotel, pretend we are not jet lagged.
+  blurb: Landed, found the hotel, pretended we were not jet lagged.
   schedule:
     - time: "4:50 PM"
-      what: Touch down at Incheon
+      what: Touched down at Incheon
     - time: "Evening"
-      what: Check in at the hotel
+      what: Checked in at the hotel
   stay: &mondrian
     name: Mondrian Seoul Itaewon
     address: 23 Jangmun-ro, Yongsan-gu, Seoul 04392, South Korea
@@ -74,11 +74,11 @@
   blurb: "Switched hotels, because John messed up the scheduling and we got two more nights in Seoul. No complaints. Myeongdong market, the wildly packed Ikseondong Hanok village, and a Pokémon Go side quest."
   schedule:
     - time: "2:00 PM"
-      what: Check out of the Mondrian
+      what: Checked out of the Mondrian
     - time: "3:00 PM"
-      what: Check in at Lotte City Hotel
+      what: Checked in at Lotte City Hotel
     - time: "5:00 PM"
-      what: Find a bar and get some cocktails and soju
+      what: Found a bar and got some cocktails and soju
   stay: &lotte
     name: Lotte City Hotel Myeongdong
     address: 362, Samil-daero, Jung-gu Seoul 100-220 KR
@@ -93,7 +93,7 @@
   blurb: "Met up with a friend in Goyang for a makgeolli festival, then dak galbi for dinner. Excellent last night in Seoul."
   schedule:
     - time: "8:00 PM"
-      what: Packing up and making sure we don't leave any of the gifts behind!
+      what: Packed up and made sure we didn't leave any of the gifts behind!
   stay: *lotte
 
 - date: 2026-10-05
@@ -102,12 +102,12 @@
   tz: Asia/Seoul
   coords: [37.3409, 126.6030]
   title: Incheon, South Korea
-  blurb: WE'RE ON A BOAT! WE'RE ON A BOAT! The ship leaves at 5 with or without us. Hopefully with.
+  blurb: WE'RE ON A BOAT! WE'RE ON A BOAT! The ship was leaving at 5 with or without us. Luckily, it was with.
   schedule:
     - time: "By 9:00 AM"
-      what: Check out of Lotte City Hotel and Uber to Incheon Port
+      what: Checked out of Lotte City Hotel and took an Uber to Incheon Port
     - time: "Midday"
-      what: Board Celebrity Millennium
+      what: Boarded Celebrity Millennium
     - time: "5:00 PM"
       what: Anchors aweigh
   port: Incheon Port International Cruise Terminal, Incheon, South Korea
@@ -122,7 +122,7 @@
   blurb: "Poolside with Dungeon Crawler Carl, then a show. The staff sang to Alessa at dinner and gave us a bottle of wine."
   # celebrate adds a party banner, balloons, and confetti to the day
   celebrate: Happy birthday, Alessa!
-  celebrate_note: The big 4-0, in the middle of the sea. There will be celebrating on board.
+  celebrate_note: The big 4-0, in the middle of the sea. There was celebrating on board.
   sleeping: Celebrity Millennium
 
 - date: 2026-10-07
@@ -134,9 +134,9 @@
   blurb: "Tangerines, volcanic rock, and a hike partway up Hallasan. Goodbye, Korea. We'll be back."
   schedule:
     - time: "7:00 AM"
-      what: Arrive in port
+      what: Arrived in port
     - time: "5:00 PM"
-      what: Ship sails
+      what: Ship sailed
   port: Jeju Island, South Korea
   sleeping: Celebrity Millennium
 
@@ -149,9 +149,9 @@
   blurb: "Konnichiwa, Japan! A park, a shrine, and some street malls. Swapped in for Kumamoto after an earthquake closed that port."
   schedule:
     - time: "7:00 AM"
-      what: Arrive in port
+      what: Arrived in port
     - time: "4:00 PM"
-      what: Ship sails
+      what: Ship sailed
   port: Hakata Port, Fukuoka, Japan
   sleeping: Celebrity Millennium
 
@@ -164,9 +164,9 @@
   blurb: "Took the ferry to Sakurajima and a bus up the active volcano. Totally normal. Made friends with the island cats and ate fried fish cakes with cheese."
   schedule:
     - time: "7:00 AM"
-      what: Arrive in port
+      what: Arrived in port
     - time: "4:00 PM"
-      what: Ship sails
+      what: Ship sailed
   port: Kagoshima Port, Kagoshima, Japan
   sleeping: Celebrity Millennium
 
@@ -179,9 +179,9 @@
   blurb: Went to Saijo for the sake breweries and stumbled right into the annual sake festival. Then okonomiyaki from a food stall on the 6th floor of a building, because of course.
   schedule:
     - time: "11:30 AM"
-      what: Arrive in port
+      what: Arrived in port
     - time: "9:00 PM"
-      what: Ship sails
+      what: Ship sailed
   port: Hiroshima Port, Hiroshima, Japan
   sleeping: Celebrity Millennium
 
@@ -207,7 +207,7 @@
   blurb: "Through the Thousand Torii Gates to the top of Mt Inari, then back to Osaka for Dotonbori, more okonomiyaki, and ice cream."
   schedule:
     - time: "8:00 AM"
-      what: Arrive in port
+      what: Arrived in port
   port: Port of Osaka, Osaka, Japan
   sleeping: Celebrity Millennium
 
@@ -220,7 +220,7 @@
   blurb: "Round two: Osaka Castle, Shinsekai market, and takoyaki. The octopus never saw it coming."
   schedule:
     - time: "8:00 PM"
-      what: Ship sails
+      what: Ship sailed
   port: Port of Osaka, Osaka, Japan
   sleeping: Celebrity Millennium
 
@@ -230,7 +230,7 @@
   tz: Asia/Tokyo
   coords: [33.9, 137.4]  # somewhere off the Kii Peninsula
   title: At sea
-  blurb: Heading for Mt Fuji. Staring meaningfully at the horizon.
+  blurb: Headed for Mt Fuji. Stared meaningfully at the horizon.
   sleeping: Celebrity Millennium
 
 - date: 2026-10-15
@@ -242,19 +242,19 @@
   blurb: "Fuji-san was shy, but came out from behind the clouds a few times. Ropeway, Hakone Shrine, then a sakura shrimp rice bowl and tuna sushi back at the port."
   schedule:
     - time: "7:00 AM"
-      what: Arrive in port
+      what: Arrived in port
     - time: "8:00 AM"
-      what: Hakone excursion sets off, with a nearly 2 hour coach ride (6 to 8 hours total)
+      what: Hakone excursion set off, with a nearly 2 hour coach ride (6 to 8 hours total)
     - time: "Then"
-      what: Hakone Ropeway over Owakudani Valley's boiling, smoking hot springs
+      what: Rode the Hakone Ropeway over Owakudani Valley's boiling, smoking hot springs
     - time: "Then"
-      what: Hakone Shrine, tucked into the mountains by the lake
+      what: Visited Hakone Shrine, tucked into the mountains by the lake
     - time: "Then"
-      what: Lake Ashi views, hoping for Fuji in the lake's mirror
+      what: Took in the views at Lake Ashi
     - time: "Afternoon"
       what: Back on board
     - time: "6:00 PM"
-      what: Ship sails
+      what: Ship sailed
   port: Shimizu Port, Shizuoka, Japan
   sleeping: Celebrity Millennium
 
@@ -264,10 +264,10 @@
   tz: Asia/Tokyo
   coords: [35.4517, 139.6475]
   title: Tokyo (Yokohama), Japan
-  blurb: "Last night on the boat, after a day of shopping and stationery stores in Tokyo. Saying goodbye to the buffet and free mocktails."
+  blurb: "Last night on the boat, after a day of shopping and stationery stores in Tokyo. Said goodbye to the buffet and free mocktails."
   schedule:
     - time: "7:30 AM"
-      what: Arrive in port
+      what: Arrived in port
   port: Port of Yokohama, Yokohama, Japan
   sleeping: Celebrity Millennium
 
@@ -280,9 +280,9 @@
   blurb: "Off the ship for the last time 😭 Imperial Palace Gardens, then katsu and ramen."
   schedule:
     - time: "Morning"
-      what: Leave the ship
+      what: Left the ship
     - time: "3:00 PM"
-      what: Check in at The Strings
+      what: Checked in at The Strings
   stay: &strings
     name: The Strings by InterContinental Tokyo
     address: Shinagawa East One Tower 26F, 2-16-1 Konan, Minato-ku, Tokyo 108-8282, Japan
@@ -317,18 +317,18 @@
   tz: Asia/Tokyo
   route: [[35.5494, 139.7798], [33.6407, -84.4277], [39.8744, -75.2424]]  # HND, ATL, PHL
   title: Tokyo to Atlanta to Philly
-  blurb: We land in Atlanta before we left Tokyo. Time travel is real. The day we lost comes back.
+  blurb: We landed in Atlanta before we left Tokyo. Time travel is real. The day we lost came back.
   schedule:
     - time: "By noon"
-      what: Check out of The Strings
+      what: Checked out of The Strings
     - time: "3:15 PM"
-      what: Delta 294 leaves Tokyo Haneda
+      what: Delta 294 left Tokyo Haneda
       link: https://www.flightaware.com/live/flight/DAL294
     - time: "2:41 PM"
-      what: Land in Atlanta, same day somehow
+      what: Landed in Atlanta, same day somehow
       tz: America/New_York
     - time: "4:20 PM"
-      what: Delta 1329 leaves Atlanta
+      what: Delta 1329 left Atlanta
       link: https://www.flightaware.com/live/flight/DAL1329
       tz: America/New_York
     - time: "6:19 PM"

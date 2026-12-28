@@ -65,9 +65,9 @@ Air days use `route:` (a list of `[lat, lng]` stops, e.g. PHL → SEA → ICN) i
 | `ship_photo`, `ship_credit` | The sea-day background photo and its credit line in the footer |
 | `home_title`, `home_message` | Heading and message on the wrap-up tile after the trip |
 
-### Hard-coded in `index.html`
+### Hard-coded in `assets/app.js`
 
-If the flights change, update these in the script at the bottom of `index.html`:
+If the flights change, update these in `assets/app.js`:
 
 - `start` and `TRIP_END`: the first departure (Sep 29, 7:05 AM Philly) and the final arrival (Oct 20, 6:19 PM Philly). After `TRIP_END` the wrap-up tile appears.
 - `flights`: when each flight is in the air (landing in Seoul, and leaving Tokyo), used for the clocks and moving the avatar
@@ -128,7 +128,7 @@ GitHub Pages builds with its own older Jekyll instead of the Gemfile's version. 
 
 | Piece | Where |
 |---|---|
-| Page and all the behavior | `index.html` (Liquid template + one inline script) |
+| Page and all the behavior | `index.html` (page) and `assets/app.js` (script) |
 | Styles | `assets/style.css` (colors are variables at the top) |
 | Trip data | `_data/days.yml` |
 | Avatar | `assets/img/us.png` |

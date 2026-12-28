@@ -33,6 +33,7 @@ import os
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import requests
 import yaml
@@ -48,6 +49,9 @@ HEADERS = {"content-type": "text/plain", "Origin": "https://photos.icloud.com"}
 PHOTO_EDGE = 1600  # longest side of the web-sized photo
 THUMB_EDGE = 480
 
+# Record names become file names, so accept only the IDs Apple actually uses.
+PHOTO_ID = re.compile(r"[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}")
+
 
 def album_token(value: str) -> str:
     """Accept the full link or just the token at the end of it."""
@@ -55,6 +59,14 @@ def album_token(value: str) -> str:
     if not match:
         sys.exit("ICLOUD_ALBUM_URL doesn't look like a shared album link")
     return match.group(1)
+
+
+def check_host(url: str, domain: str) -> str:
+    """Only talk to Apple over HTTPS, whatever address the album data hands back."""
+    parts = urlsplit(url)
+    if parts.scheme != "https" or not (parts.hostname or "").endswith("." + domain):
+        sys.exit(f"Unexpected address in the album data (expected https on {domain})")
+    return url
 
 
 def resolve(token: str) -> dict:
@@ -75,7 +87,7 @@ def resolve(token: str) -> dict:
 
 def fetch_records(token: str, share: dict) -> list[dict]:
     access = share["anonymousPublicAccess"]
-    base = access["databasePartition"].replace(":443", "")
+    base = check_host(access["databasePartition"], "icloud.com").replace(":443", "")
     records, sync_token = [], None
     while True:
         zone = {"zoneID": share["zoneID"], "reverse": False}
@@ -122,7 +134,7 @@ def people(share: dict) -> dict[str, str]:
 
 
 def download(url: str) -> Image.Image:
-    r = requests.get(url.replace("${f}", "photo.jpg"), timeout=120)
+    r = requests.get(check_host(url.replace("${f}", "photo.jpg"), "icloud-content.com"), timeout=120)
     r.raise_for_status()
     img = Image.open(io.BytesIO(r.content))
     # Bake in the rotation, then drop all metadata (GPS included) by saving fresh pixels.
@@ -146,6 +158,9 @@ def main() -> None:
     args = ap.parse_args()
 
     token = album_token(os.environ.get("ICLOUD_ALBUM_URL", ""))
+    if os.environ.get("GITHUB_ACTIONS"):
+        # The secret is the whole link; hide the bare token in the public logs too.
+        print(f"::add-mask::{token}", flush=True)
     share = resolve(token)
     records = fetch_records(token, share)
     names = people(share)
@@ -166,14 +181,15 @@ def main() -> None:
             continue
         if not r.get("deleted") and rtype == "CPLMaster":
             masters[rname] = r
-        if rtype == "CPLPost":
+        if rtype == "CPLPost" and r.get("created", {}).get("userRecordName") in allowed:
             captions[rname] = field(r, "caption", "")
-    
+
     if _skipped_record_count:
         print(f"skipped {_skipped_record_count} records with missing recordType/recordName")
-        PHOTO_DIR.mkdir(parents=True, exist_ok=True)
-        photos, skipped = [], {"outside trip": 0, "hidden": 0, "video": 0, "not allowed": 0}
-        strangers = {}
+
+    PHOTO_DIR.mkdir(parents=True, exist_ok=True)
+    photos, skipped = [], {"outside trip": 0, "hidden": 0, "video": 0, "not allowed": 0}
+    strangers = set()
 
     for asset in records:
         if asset.get("recordType") != "CPLAsset" or asset.get("deleted"):
@@ -184,7 +200,7 @@ def main() -> None:
         by = asset.get("created", {}).get("userRecordName", "")
         if by not in allowed:
             skipped["not allowed"] += 1
-            strangers[by] = names.get(by, "someone not in the album")
+            strangers.add(by)
             continue
         master = masters.get((field(asset, "masterRef") or {}).get("recordName"))
         medium = master and field(master, "resJPEGMedRes")
@@ -203,7 +219,10 @@ def main() -> None:
                 continue
             day = args.pretend_day
 
-        pid = asset["recordName"].lower()
+        pid = str(asset.get("recordName", "")).lower()
+        if not PHOTO_ID.fullmatch(pid):
+            skipped["odd ID"] = skipped.get("odd ID", 0) + 1
+            continue
         big, thumb = PHOTO_DIR / f"{pid}.jpg", PHOTO_DIR / f"{pid}-thumb.jpg"
         if big.exists() and thumb.exists():
             with Image.open(big) as im:
@@ -238,9 +257,14 @@ def main() -> None:
 
     skips = ", ".join(f"{n} {k}" for k, n in skipped.items() if n) or "none"
     print(f"{len(photos)} photos published; skipped: {skips}")
-    for rid, name in strangers.items():
-        print(f"  not published, added by {name}: {rid}  (add to PHOTO_UPLOADERS to allow)")
+    for rid in sorted(strangers):
+        print(f"  not published, added by {rid}  (add to PHOTO_UPLOADERS to allow)")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except requests.RequestException as e:
+        # The full error includes the request address, which contains the album token.
+        status = f" (HTTP {e.response.status_code})" if e.response is not None else ""
+        sys.exit(f"iCloud request failed: {type(e).__name__}{status}")

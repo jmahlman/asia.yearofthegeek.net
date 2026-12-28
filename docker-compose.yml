@@ -4,8 +4,8 @@ services:
     working_dir: /site
     command: sh -c "bundle install && bundle exec jekyll serve --host 0.0.0.0 --livereload --force_polling"
     ports:
-      - "4000:4000"
-      - "35729:35729"
+      - "127.0.0.1:4000:4000"
+      - "127.0.0.1:35729:35729"
     volumes:
       - .:/site
       - bundle:/usr/local/bundle

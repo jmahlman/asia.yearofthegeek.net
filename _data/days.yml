@@ -12,7 +12,7 @@
   tz: America/New_York
   route: [[39.8744, -75.2424], [47.4502, -122.3088], [37.4602, 126.4407]]  # PHL, SEA, ICN
   title: Philly to Seattle to Seoul
-  blurb: Roughly one billion hours of airplane. We lose a whole day to the date line and nobody gives it back until Oct 20.
+  blurb: "Roughly one billion hours of airplane, some of it nearly empty. We lose a whole day to the date line and nobody gives it back until Oct 20."
   schedule:
     - time: "7:05 AM"
       what: Delta 2092 leaves Philadelphia
@@ -53,7 +53,7 @@
   tz: Asia/Seoul
   coords: [37.5345, 126.9937]
   title: Seoul, South Korea (Yongsan)
-  blurb: Free day. Korean fried chicken is on the agenda. So is more Korean fried chicken.
+  blurb: "Explored Myeongdong, then watched the rainbow fountain show at Banpo Bridge."
   stay: *mondrian
 
 - date: 2026-10-02
@@ -62,7 +62,7 @@
   tz: Asia/Seoul
   coords: [37.5345, 126.9937]
   title: Seoul, South Korea (Yongsan)
-  blurb: Palaces, markets, snacks. The official plan is mostly vibes.
+  blurb: "Wore traditional hanbok to Gyeongbokgung Palace. Very fun, so many steps."
   stay: *mondrian
 
 - date: 2026-10-03
@@ -71,7 +71,7 @@
   tz: Asia/Seoul
   coords: [37.5345, 126.9937]
   title: Seoul, South Korea (Myeongdong)
-  blurb: Switch hotels! John messed up scheduling, so were staying in Seoul for another 2 nigts! No complaints.
+  blurb: "Switched hotels, because John messed up the scheduling and we got two more nights in Seoul. No complaints. Myeongdong market, the wildly packed Ikseondong Hanok village, and a Pokémon Go side quest."
   schedule:
     - time: "2:00 PM"
       what: Check out of the Mondrian
@@ -80,9 +80,9 @@
     - time: "5:00 PM"
       what: Find a bar and get some cocktails and soju
   stay: &lotte
-    name: Stay Lotte City Hotel Myeongdong
+    name: Lotte City Hotel Myeongdong
     address: 362, Samil-daero, Jung-gu Seoul 100-220 KR
-    phone: "+82 02-6112-1000"
+    phone: "+82 2-6112-1000"
 
 - date: 2026-10-04
   emoji: "🛏️"
@@ -90,7 +90,7 @@
   tz: Asia/Seoul
   coords: [37.5345, 126.9937]
   title: Seoul, South Korea (Myeongdong)
-  blurb: Our final night in Seoul. Hoping to make the best of it.
+  blurb: "Met up with a friend in Goyang for a makgeolli festival, then dak galbi for dinner. Excellent last night in Seoul."
   schedule:
     - time: "8:00 PM"
       what: Packing up and making sure we don't leave any of the gifts behind!
@@ -119,7 +119,7 @@
   tz: Asia/Seoul
   coords: [34.9, 125.9]  # somewhere in the Yellow Sea
   title: At sea
-  blurb: Nothing but ocean. Conducting a thorough investigation of the buffet, and the cake.
+  blurb: "Poolside with Dungeon Crawler Carl, then a show. The staff sang to Alessa at dinner and gave us a bottle of wine."
   # celebrate adds a party banner, balloons, and confetti to the day
   celebrate: Happy birthday, Alessa!
   celebrate_note: The big 4-0, in the middle of the sea. There will be celebrating on board.
@@ -131,7 +131,7 @@
   tz: Asia/Seoul
   coords: [33.5205, 126.5430]
   title: Jeju Island, South Korea
-  blurb: A volcanic island famous for tangerines. We will be eating tangerines.
+  blurb: "Tangerines, volcanic rock, and a hike partway up Hallasan. Goodbye, Korea. We'll be back."
   schedule:
     - time: "7:00 AM"
       what: Arrive in port
@@ -146,7 +146,7 @@
   tz: Asia/Tokyo
   coords: [33.6030, 130.4020]
   title: Fukuoka, Japan
-  blurb: Konnichiwa, Japan! Ramen capital of the world. Swapped in for Kumamoto after an earthquake closed that port.
+  blurb: "Konnichiwa, Japan! A park, a shrine, and some street malls. Swapped in for Kumamoto after an earthquake closed that port."
   schedule:
     - time: "7:00 AM"
       what: Arrive in port
@@ -161,7 +161,7 @@
   tz: Asia/Tokyo
   coords: [31.5660, 130.5690]
   title: Kagoshima, Japan
-  blurb: A city with an active volcano right across the bay. Totally normal.
+  blurb: "Took the ferry to Sakurajima and a bus up the active volcano. Totally normal. Made friends with the island cats and ate fried fish cakes with cheese."
   schedule:
     - time: "7:00 AM"
       what: Arrive in port
@@ -191,11 +191,11 @@
   tz: Asia/Tokyo
   coords: [33.9, 134.3]  # somewhere off Shikoku
   title: At sea
-  blurb: Sailing toward Osaka. Napping at a professional level.
+  blurb: "Four ports in a row earned us a pool day. Then the Birds disappointed."
   schedule:
     # Kickoff is 9:30 AM EDT Sunday, which is 10:30 PM the same day in Japan
     - time: "10:30 PM"
-      what: Hoping the Wi-Fi aboard lets us watch the Birds 🦅
+      what: Watched the Birds disappoint 🦅
   sleeping: Celebrity Millennium
 
 - date: 2026-10-12
@@ -204,7 +204,7 @@
   tz: Asia/Tokyo
   coords: [34.6556, 135.4306]
   title: Kyoto and Osaka, Japan
-  blurb: The ship stays overnight, so we get two whole days. Temples by day, takoyaki by night.
+  blurb: "Through the Thousand Torii Gates to the top of Mt Inari, then back to Osaka for Dotonbori, more okonomiyaki, and ice cream."
   schedule:
     - time: "8:00 AM"
       what: Arrive in port
@@ -217,7 +217,7 @@
   tz: Asia/Tokyo
   coords: [34.6556, 135.4306]
   title: Kyoto and Osaka, Japan
-  blurb: Round two. More takoyaki. The octopus never saw it coming.
+  blurb: "Round two: Osaka Castle, Shinsekai market, and takoyaki. The octopus never saw it coming."
   schedule:
     - time: "8:00 PM"
       what: Ship sails
@@ -239,7 +239,7 @@
   tz: Asia/Tokyo
   coords: [35.0150, 138.5000]
   title: Mt Fuji (Shimizu), Japan
-  blurb: Fuji-san, please come out from behind the clouds. We came a long way. Off to Hakone National Park, where on a clear day you get two Fujis, one in the sky and one reflected in Lake Ashi.
+  blurb: "Fuji-san was shy, but came out from behind the clouds a few times. Ropeway, Hakone Shrine, then a sakura shrimp rice bowl and tuna sushi back at the port."
   schedule:
     - time: "7:00 AM"
       what: Arrive in port
@@ -264,7 +264,7 @@
   tz: Asia/Tokyo
   coords: [35.4517, 139.6475]
   title: Tokyo (Yokohama), Japan
-  blurb: Last night on the boat. Saying goodbye to the buffet and free mocktails.
+  blurb: "Last night on the boat, after a day of shopping and stationery stores in Tokyo. Saying goodbye to the buffet and free mocktails."
   schedule:
     - time: "7:30 AM"
       what: Arrive in port
@@ -277,7 +277,7 @@
   tz: Asia/Tokyo
   coords: [35.6275, 139.7430]
   title: Tokyo, Japan
-  blurb: Off the ship and into Tokyo. The hotel is next to Shinagawa Station for maximum train chaos.
+  blurb: "Off the ship for the last time 😭 Imperial Palace Gardens, then katsu and ramen."
   schedule:
     - time: "Morning"
       what: Leave the ship
@@ -294,11 +294,11 @@
   tz: Asia/Tokyo
   coords: [35.6275, 139.7430]
   title: Tokyo, Japan
-  blurb: Free day. Sushi, vending machines, getting lost on purpose.
+  blurb: "Bonsai museum, train museum, more okonomiyaki, and hotel bar cocktails. Then a two hour power nap before a 2 AM Eagles game."
   schedule:
     # Kickoff is 1:00 PM EDT Sunday, which is 2:00 AM Monday in Japan
     - time: "2:00 AM"
-      what: Looking for a bar to watch the Eagles game 🦅
+      what: Eagles game at a cheesesteak place in Tokyo. Horrible game, great food and people 🦅
       date: 2026-10-19
   stay: *strings
 
@@ -308,7 +308,7 @@
   tz: Asia/Tokyo
   coords: [35.6275, 139.7430]
   title: Tokyo, Japan
-  blurb: Last full day. Shopping for an extra suitcase to hold the snacks.
+  blurb: "Laundry, Nintendo Tokyo, and Onitsuka Tiger. Omurice for dinner, a walk past Shibuya Scramble, and one perfect sake sour."
   stay: *strings
 
 - date: 2026-10-20
